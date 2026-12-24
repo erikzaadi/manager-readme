@@ -45,6 +45,10 @@ My schedule can get hectic, but here’s how best to reach me:
 
 Don't wait for our next 1:1 if you have anything urgent!  
 
+### When I’m New Here  
+Here’s [how I start with a new team](./first-weeks.md): a week of listening, a month of mapping and building trust, then building the team's identity.  
+It’s also how I coach new team leaders, whether they were promoted from IC, moved from another team or joined from outside.  
+
 ### My Known Bugs 🐞  
 
 ![](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3ZlZ2RwdGdkeDF5YzdiN21yNXUxbXgxNmdwd2lkcHlnam9zeDMyYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3owyoUHuSSqDMEzVRu/giphy.gif)
@@ -75,16 +79,20 @@ We’re all human, and it’s always fine to ask for more help or more independe
 
 ## Templates & Rituals
 
-I use structured rituals like PEP for ICs and LEAP (Leadership Evolution and Performance) for managers, so we have regular, honest checkpoints on growth, alignment and leadership impact.
+I use structured rituals like PEP for ICs and LEAP (Leadership Evaluation and Performance) for managers, so we have regular, honest checkpoints on growth, alignment and leadership impact.
 
 Here are the documents and rituals that support how we work and grow together:
 
-- [Intro Talk Checklist](./introduction-talk.md) – What we’ll go over when you first join  
-- [1:1 Structure](./1on1.md) – Format and expectations for our regular syncs  
-- [Skip-Level Meeting Format](./skip-level.md) – How I run skip-levels and what I want to learn  
-- [Personal Goals Doc](./personal-goals-doc.md) – Your career growth sandbox  
-- [PEP Process](./bi-yearly-pep-process.md) – Bi-yearly deep-dive on growth and feedback for ICs  
-- [LEAP Process](./bi-yearly-leap-process.md) – Leadership Evolution and Performance, bi-yearly reflection and alignment for managers  
+- [First Week, First Month, and the Rest](./first-weeks.md): How I start with a new team, and how I coach new team leaders to start with theirs  
+- [Intro Talk Checklist](./introduction-talk.md): What we’ll go over when you first join  
+- [Manager Intro Talk](./manager-introduction-talk.md): Our first talk when you’re a team leader reporting to me, and the tone it sets  
+- [1:1 Structure](./1on1.md): Format and expectations for our regular syncs  
+- [1:1s With Managers](./1on1-managers.md): How our 1:1s work when you’re a team leader, including Agenda FTW  
+- [Skip-Level Meeting Format](./skip-level.md): How I run skip-levels and what I want to learn  
+- [Personal Goals Doc](./personal-goals-doc.md): Your career growth sandbox  
+- [PEP Process](./bi-yearly-pep-process.md): Bi-yearly deep-dive on growth and feedback for ICs  
+- [Manager Coaching Program](./manager-coaching.md): How I coach new managers and ICs on their way to becoming one  
+- [LEAP Process](./bi-yearly-leap-process.md): Leadership Evaluation and Performance, bi-yearly reflection and alignment for managers  
 
 
 ## For ICs (Direct Reports)  
@@ -130,10 +138,12 @@ This section is for managers I manage directly.
 
 ### Coaching & Development  
 
-- **My Coaching:** I’ll support and coach you directly.  
+- **My Coaching:** I’ll support and coach you directly. First-time managers can also opt in to my [Manager Coaching Program](./manager-coaching.md).  
 - **Peer 2 Peer Coaching:** I expect you to coach each other as peers where applicable, hold each other accountable and give kudos, don't wait for others to give feedback.  
-- **Skip Levels:** Monthly, 30 min with your reports, to hear directly from them.  
-- **LEAP:** Twice a year we will run LEAP (Leadership Evolution and Performance), a structured reflection and feedback conversation focused on your leadership, your team’s health, and alignment with org level goals. LEAP is the manager-focused equivalent of the PEP for ICs, adapted for the realities of leading a team.
+- **Our First Talk:** It sets the tone: you own the team, I back you up, and I expect feedback to be acted on. See the [Manager Intro Talk](./manager-introduction-talk.md).  
+- **Starting a New Team:** New to leading, new to this team, or new to the company? We’ll go through [First Week, First Month, and the Rest](./first-weeks.md) together.  
+- **Skip Levels:** Every 2 months, 30 min with your reports, to hear directly from them.  
+- **LEAP:** Twice a year we will run LEAP (Leadership Evaluation and Performance), a structured reflection and feedback conversation focused on your leadership, your team’s health, and alignment with org level goals. LEAP is the manager-focused equivalent of the PEP for ICs, adapted for the realities of leading a team.
 
 ### Expectations  
 
@@ -146,7 +156,7 @@ This section is for managers I manage directly.
 
 - **1:1s:** About you, feedback, and growth, not tasks.  
 - **The Faucet Analogy:** You control how involved I get. Dial it up/down as needed.  
-- **Slack canvas:** Open place to put points to talk about in our upcoming 1:1.  
+- **Agenda FTW:** A Slack canvas in our DM, or any format private to us both, for what we each want to talk about and our action items. See [1:1s With Managers](./1on1-managers.md).  
 
 ### Collaboration  
 

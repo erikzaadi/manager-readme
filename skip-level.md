@@ -7,7 +7,7 @@
 
 ## How often?
 
-Roughly twice per quarter, depending on schedules
+Roughly every 2 months, depending on schedules
 
 ## What we'll talk about
 
